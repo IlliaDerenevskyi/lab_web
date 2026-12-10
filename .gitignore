@@ -3,3 +3,5 @@ ind_works/
 .gitignore
 /ind
 node_modules/
+.DS_Store
+__MACOSX/

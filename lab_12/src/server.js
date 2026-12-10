@@ -25,7 +25,8 @@ async function start() {
   process.on('SIGINT', shutdown);
 }
 start().catch(err => {
-  console.error('Startup failed:', err.name, err.name === 'MongooseServerSelectionError'
+  console.error('Startup failed:', err.name, err.code || '', err.message);
+  console.error(err.name === 'MongooseServerSelectionError'
     ? '(check Atlas Network Access, credentials and cluster status)' : '');
   process.exit(1);
 });
