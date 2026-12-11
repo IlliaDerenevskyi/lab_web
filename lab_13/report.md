@@ -8,7 +8,7 @@
 
 ## Посилання
 - GitHub: [lab_13](https://github.com/IlliaDerenevskyi/lab_web/tree/main/lab_13)
-- Angular (Static Site): <додайте посилання після розгортання>
+- Angular (Static Site): [https://lab-web-1.onrender.com](https://lab-web-1.onrender.com/sensors)
 - REST API: [https://lab-web-e8eg.onrender.com/api/sensors](https://lab-web-e8eg.onrender.com/api/sensors)
 
 ## Виконання роботи
